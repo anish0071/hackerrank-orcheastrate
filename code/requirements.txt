@@ -1,0 +1,8 @@
+ultralytics
+pandas
+opencv-python
+transformers
+torch
+python-dotenv
+requests
+huggingface_hub

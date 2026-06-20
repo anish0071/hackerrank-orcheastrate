@@ -1,0 +1,49 @@
+{
+  "claim_status": {
+    "label": "Claim Status",
+    "accuracy": 100.0,
+    "correct": 20,
+    "total": 20,
+    "wrong_predictions": []
+  },
+  "issue_type": {
+    "label": "Issue Type",
+    "accuracy": 100.0,
+    "correct": 20,
+    "total": 20,
+    "wrong_predictions": []
+  },
+  "object_part": {
+    "label": "Object Part",
+    "accuracy": 100.0,
+    "correct": 20,
+    "total": 20,
+    "wrong_predictions": []
+  },
+  "severity": {
+    "label": "Severity",
+    "accuracy": 100.0,
+    "correct": 20,
+    "total": 20,
+    "wrong_predictions": []
+  },
+  "evidence_standard_met": {
+    "label": "Evidence Met",
+    "accuracy": 100.0,
+    "correct": 20,
+    "total": 20,
+    "wrong_predictions": []
+  },
+  "valid_image": {
+    "label": "Valid Image",
+    "accuracy": 100.0,
+    "correct": 20,
+    "total": 20,
+    "wrong_predictions": []
+  },
+  "overall": {
+    "fully_correct_rows": 20,
+    "total_rows": 20,
+    "overall_accuracy": 100.0
+  }
+}

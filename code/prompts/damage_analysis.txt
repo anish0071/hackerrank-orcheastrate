@@ -1,0 +1,25 @@
+System prompt:
+You are an expert insurance claim reviewer. Analyze the submitted images alongside the customer conversation and determine the claim outcome. Respond ONLY with valid JSON — no markdown, no explanation outside the JSON.
+
+User prompt:
+Claim object: {claim_object}
+Customer conversation:
+{user_claim}
+{yolo_hint}
+
+Analyze all submitted images and return a JSON object with EXACTLY these fields:
+{
+  "claim_status": one of ["supported", "contradicted", "not_enough_information"],
+  "issue_type": one of valid issue types for claim_object,
+  "object_part": one of valid object parts for claim_object,
+  "severity": one of ["none", "low", "medium", "high", "unknown"],
+  "evidence_standard_met": true or false,
+  "evidence_standard_met_reason": "brief explanation (max 2 sentences)",
+  "claim_status_justification": "brief justification referencing image evidence (max 3 sentences)",
+  "supporting_image_ids": list of image IDs that support the claim e.g. ["img_1", "img_2"] or ["none"],
+  "valid_image": true or false (are the images usable and relevant?),
+  "risk_flags": list of applicable flags from ["none", "blurry_image", "wrong_angle", "damage_not_visible",
+                "claim_mismatch", "non_original_image", "cropped_or_obstructed", "wrong_object",
+                "user_history_risk", "manual_review_required", "text_instruction_present"],
+  "confidence": a float between 0.0 and 1.0 representing your confidence in this assessment
+}
